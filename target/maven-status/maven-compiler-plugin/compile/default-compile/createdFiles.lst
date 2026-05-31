@@ -1,0 +1,6 @@
+com\hue\javaee\pojo\Result.class
+com\hue\javaee\Mapper\StudentMapper.class
+com\hue\javaee\JavaEeApplication.class
+com\hue\javaee\Service\impl\StudentServiceImpl.class
+com\hue\javaee\Service\StudentService.class
+com\hue\javaee\Controller\StudentController.class
