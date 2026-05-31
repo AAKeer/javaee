@@ -10,6 +10,8 @@ import org.springframework.jdbc.datasource.init.ScriptUtils;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/student")
 public class StudentController {
@@ -22,5 +24,9 @@ public class StudentController {
         return Result.success();
     }
 
-
+    @GetMapping("/selectall")
+    public Result<List<Student>> selectAll(){
+        List<Student> students = studentService.selectAll();
+        return Result.success(students);
+    }
 }
